@@ -1,0 +1,62 @@
+[
+  {
+    "id": "normal_sinus_rhythm",
+    "title": "Normal Sinus Rhythm",
+    "category": "classification",
+    "content": "Normal sinus rhythm (NSR) is characterised by a heart rate between 60 and 100 beats per minute originating from the sinoatrial (SA) node. The ECG shows regular P waves preceding each QRS complex with a consistent PR interval of 0.12 to 0.20 seconds. The QRS duration is typically less than 0.12 seconds. NSR indicates proper electrical conduction through the heart. Factors that can affect heart rate within the normal range include age, fitness level, medication use, and emotional state. Athletes often have resting heart rates at the lower end of normal due to increased vagal tone."
+  },
+  {
+    "id": "sinus_bradycardia",
+    "title": "Sinus Bradycardia",
+    "category": "classification",
+    "content": "Sinus bradycardia is defined as a sinus rhythm with a rate below 60 beats per minute. The ECG morphology is normal with regular P waves and QRS complexes, but the RR intervals are prolonged. Common physiological causes include high vagal tone in athletes, sleep states, and young healthy individuals. Pathological causes include hypothyroidism, hypothermia, increased intracranial pressure, inferior myocardial infarction, and medications such as beta-blockers, calcium channel blockers, and digoxin. Symptomatic bradycardia may present with dizziness, syncope, fatigue, or exercise intolerance. Treatment is guided by symptoms: asymptomatic bradycardia in healthy individuals typically requires no intervention, while symptomatic cases may require atropine acutely or permanent pacemaker implantation."
+  },
+  {
+    "id": "sinus_tachycardia",
+    "title": "Sinus Tachycardia",
+    "category": "classification",
+    "content": "Sinus tachycardia is defined as a sinus rhythm with a rate exceeding 100 beats per minute. The ECG shows normal P wave morphology with shortened RR intervals. It is typically a physiological response to increased metabolic demand. Common causes include exercise, anxiety, pain, fever, dehydration, anaemia, hyperthyroidism, heart failure, pulmonary embolism, and stimulant use including caffeine. Inappropriate sinus tachycardia (IST) occurs when the heart rate is disproportionately elevated relative to physiological demand. Management focuses on treating the underlying cause. Persistent unexplained tachycardia warrants investigation for underlying pathology."
+  },
+  {
+    "id": "ecg_waveform_components",
+    "title": "ECG Waveform Components",
+    "category": "education",
+    "content": "The ECG waveform consists of several distinct components. The P wave represents atrial depolarisation and is normally upright in leads I, II, and aVF. The PR interval (0.12-0.20s) represents conduction through the AV node. The QRS complex represents ventricular depolarisation: the Q wave is the initial negative deflection, the R wave is the first positive deflection, and the S wave is the negative deflection following the R wave. Normal QRS duration is less than 0.12 seconds. The ST segment represents early ventricular repolarisation and should be isoelectric. The T wave represents ventricular repolarisation and is normally concordant with the QRS complex. The QT interval represents the total duration of ventricular depolarisation and repolarisation."
+  },
+  {
+    "id": "heart_rate_variability",
+    "title": "Heart Rate Variability",
+    "category": "education",
+    "content": "Heart rate variability (HRV) refers to the variation in time intervals between consecutive heartbeats (RR intervals). Higher HRV generally indicates better cardiovascular health and autonomic nervous system function. Low HRV is associated with increased risk of cardiovascular mortality, diabetes, and depression. HRV is influenced by respiration (respiratory sinus arrhythmia), autonomic tone, age, fitness level, and various pathological conditions. Time-domain measures include SDNN (standard deviation of NN intervals) and RMSSD (root mean square of successive differences). HRV analysis from ECG recordings provides valuable non-invasive assessment of cardiac autonomic function."
+  },
+  {
+    "id": "signal_quality_factors",
+    "title": "ECG Signal Quality and Artefacts",
+    "category": "technical",
+    "content": "ECG signal quality is affected by several factors. Electrode placement and skin preparation significantly impact signal clarity. Common artefacts include baseline wander caused by respiration or patient movement, powerline interference at 50 or 60 Hz, muscle tremor artefact from skeletal muscle activity, and electrode motion artefact. Digital signal processing techniques such as bandpass filtering (typically 0.5-40 Hz for monitoring), notch filtering for powerline removal, and adaptive filtering can improve signal quality. Signal-to-noise ratio (SNR) and the coefficient of variation are commonly used metrics for assessing ECG signal quality. Poor signal quality can lead to inaccurate heart rate estimation and misclassification."
+  },
+  {
+    "id": "clinical_bradycardia_management",
+    "title": "Clinical Management of Bradycardia",
+    "category": "clinical",
+    "content": "Bradycardia management follows the ACLS (Advanced Cardiovascular Life Support) algorithm. Assessment begins with evaluating hemodynamic stability: blood pressure, mental status, signs of shock, chest pain, and acute heart failure. For symptomatic bradycardia, first-line treatment is atropine 0.5mg IV, which may be repeated every 3-5 minutes to a maximum of 3mg. If atropine is ineffective, options include transcutaneous pacing, dopamine infusion (2-20 mcg/kg/min), or epinephrine infusion (2-10 mcg/min). Patients with recurrent symptomatic bradycardia, high-grade AV block, or sick sinus syndrome typically require permanent pacemaker implantation. Reversible causes should always be identified and treated."
+  },
+  {
+    "id": "clinical_tachycardia_management",
+    "title": "Clinical Management of Tachycardia",
+    "category": "clinical",
+    "content": "Sinus tachycardia management focuses on identifying and treating the underlying cause rather than the heart rate itself. Initial assessment includes vital signs, hydration status, medication review, and screening for common causes such as pain, anxiety, fever, anaemia, and hyperthyroidism. Laboratory investigations may include complete blood count, thyroid function tests, and metabolic panel. If the tachycardia is due to a specific treatable condition, addressing that condition should resolve the elevated heart rate. Rate-controlling medications such as beta-blockers may be considered when sinus tachycardia causes significant symptoms and the underlying cause cannot be immediately resolved. Persistent unexplained sinus tachycardia warrants cardiology referral."
+  },
+  {
+    "id": "ml_ecg_classification",
+    "title": "Machine Learning for ECG Classification",
+    "category": "technical",
+    "content": "Machine learning approaches to ECG classification include convolutional neural networks (CNNs), recurrent neural networks (RNNs), and transformer architectures. One-dimensional CNNs are particularly effective for ECG analysis as they can learn hierarchical temporal features directly from raw waveform data. Common preprocessing steps include bandpass filtering, baseline wander removal, R-peak detection, and signal normalisation. The MIT-BIH Arrhythmia Database is a widely used benchmark dataset containing 48 half-hour recordings from 47 subjects. Model evaluation typically uses accuracy, sensitivity, specificity, and F1-score metrics. Transfer learning and data augmentation techniques can improve performance when training data is limited. Explainability techniques such as Grad-CAM and attention maps help clinicians understand model decisions."
+  },
+  {
+    "id": "bpm_classification_criteria",
+    "title": "BPM Classification Clinical Criteria",
+    "category": "classification",
+    "content": "Heart rate classification into bradycardia, normal, and tachycardia follows established clinical thresholds. Bradycardia is defined as a heart rate below 60 BPM. Within bradycardia, rates of 50-59 BPM are considered mild, 40-49 BPM moderate, and below 40 BPM severe. Normal sinus rhythm spans 60-100 BPM, with typical resting rates for adults being 60-80 BPM. Tachycardia is defined as a heart rate above 100 BPM. Mild tachycardia ranges from 100-120 BPM, moderate from 120-150 BPM, and rates above 150 BPM are considered severe and require urgent evaluation. These thresholds apply to adults at rest; paediatric normal ranges vary significantly by age. Context matters: a heart rate of 55 BPM in a trained athlete is physiologically normal, while the same rate in an elderly patient on beta-blockers may warrant monitoring."
+  }
+]

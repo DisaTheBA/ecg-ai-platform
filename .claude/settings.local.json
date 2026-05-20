@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(Copy-Item \".env.example\" \".env\" -Force)"
-    ]
-  }
-}
